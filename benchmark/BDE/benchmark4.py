@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """RAG-augmented benchmark.
 
-Difference from benchmark2.py / benchmark3.py: before every question the
+Difference from benchmark.py: before every question the
 benchmark retrieves evidence from the local RAG store (X0RAGTool, parsed
 LlamaIndex store) and prepends that evidence to the prompt, so the model is
 evaluated on "can the RAG context make it answer correctly".
