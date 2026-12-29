@@ -1,0 +1,605 @@
+[
+    {
+        "system_prompt": "You are an expert in organic chemistry."
+    },
+    {
+        "id": "Q001",
+        "question": "What is the bond dissociation energy (D298) of the F-Sm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[553.7, 576.3]"
+    },
+    {
+        "id": "Q002",
+        "question": "What is the bond dissociation energy (D298) of the Br-Sm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[324.772, 338.028]"
+    },
+    {
+        "id": "Q003",
+        "question": "What is the bond dissociation energy (D298) of the Al-V bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[144.452, 150.348]"
+    },
+    {
+        "id": "Q004",
+        "question": "What is the bond dissociation energy (D298) of the Pb-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[239.3, 260.3]"
+    },
+    {
+        "id": "Q005",
+        "question": "What is the bond dissociation energy (D298) of the B-Ce bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[284, 326]"
+    },
+    {
+        "id": "Q006",
+        "question": "What is the bond dissociation energy (D298) of the Au-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[222.6, 251.8]"
+    },
+    {
+        "id": "Q007",
+        "question": "What is the bond dissociation energy (D298) of the Br-In bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[399, 419]"
+    },
+    {
+        "id": "Q008",
+        "question": "What is the bond dissociation energy (D298) of the Br-Tl bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[310, 352]"
+    },
+    {
+        "id": "Q009",
+        "question": "What is the bond dissociation energy (D298) of the O-Pa bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[776.16, 807.84]"
+    },
+    {
+        "id": "Q010",
+        "question": "What is the bond dissociation energy (D298) of the B-Ir bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[495.2, 529.2]"
+    },
+    {
+        "id": "Q011",
+        "question": "What is the bond dissociation energy (D298) of the Ne-Xe bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[4.2238, 4.3962]"
+    },
+    {
+        "id": "Q012",
+        "question": "What is the bond dissociation energy (D298) of the O-Pb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[374.752, 390.048]"
+    },
+    {
+        "id": "Q013",
+        "question": "What is the bond dissociation energy (D298) of the Se-Sr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[238.4, 263.6]"
+    },
+    {
+        "id": "Q014",
+        "question": "What is the bond dissociation energy (D298) of the F-K bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[479.416, 498.984]"
+    },
+    {
+        "id": "Q015",
+        "question": "What is the bond dissociation energy (D298) of the Al-Pd bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[242.3, 266.5]"
+    },
+    {
+        "id": "Q016",
+        "question": "What is the bond dissociation energy (D298) of the F-Np bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[380, 480]"
+    },
+    {
+        "id": "Q017",
+        "question": "What is the bond dissociation energy (D298) of the Cl-Sm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[410.326, 427.074]"
+    },
+    {
+        "id": "Q018",
+        "question": "What is the bond dissociation energy (D298) of the Al-Ca bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[51.646, 53.754]"
+    },
+    {
+        "id": "Q019",
+        "question": "What is the bond dissociation energy (D298) of the As-D bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[264.894, 275.706]"
+    },
+    {
+        "id": "Q020",
+        "question": "What is the bond dissociation energy (D298) of the Au-Ca bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[245.392, 255.408]"
+    },
+    {
+        "id": "Q021",
+        "question": "What is the bond dissociation energy (D298) of the Be-Br bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[309.68, 322.32]"
+    },
+    {
+        "id": "Q022",
+        "question": "What is the bond dissociation energy (D298) of the Au-Sn bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[249.3, 263.7]"
+    },
+    {
+        "id": "Q023",
+        "question": "What is the bond dissociation energy (D298) of the Eu-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[236.4, 265.6]"
+    },
+    {
+        "id": "Q024",
+        "question": "What is the bond dissociation energy (D298) of the Gd-Se bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[415, 445]"
+    },
+    {
+        "id": "Q025",
+        "question": "What is the bond dissociation energy (D298) of the Ag-Cu bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[161.9, 181.1]"
+    },
+    {
+        "id": "Q026",
+        "question": "What is the bond dissociation energy (D298) of the Ga-Kr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[3.9984, 4.1616]"
+    },
+    {
+        "id": "Q027",
+        "question": "What is the bond dissociation energy (D298) of the Ba-O bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[548.6, 575.4]"
+    },
+    {
+        "id": "Q028",
+        "question": "What is the bond dissociation energy (D298) of the Mn-Mn bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[52, 71.2]"
+    },
+    {
+        "id": "Q029",
+        "question": "What is the bond dissociation energy (D298) of the In-Kr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[4.753, 4.947]"
+    },
+    {
+        "id": "Q030",
+        "question": "What is the bond dissociation energy (D298) of the Ni-Si bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[301, 335]"
+    },
+    {
+        "id": "Q031",
+        "question": "What is the bond dissociation energy (D298) of the Te-Ti bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[272, 306]"
+    },
+    {
+        "id": "Q032",
+        "question": "What is the bond dissociation energy (D298) of the Cs-H bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[171.85672, 178.87128]"
+    },
+    {
+        "id": "Q033",
+        "question": "What is the bond dissociation energy (D298) of the C-La bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[443, 483]"
+    },
+    {
+        "id": "Q034",
+        "question": "What is the bond dissociation energy (D298) of the Ce-S bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[557.62, 580.38]"
+    },
+    {
+        "id": "Q035",
+        "question": "What is the bond dissociation energy (D298) of the I-Sm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[287.238, 298.962]"
+    },
+    {
+        "id": "Q036",
+        "question": "What is the bond dissociation energy (D298) of the B-Cl bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[418.46, 435.54]"
+    },
+    {
+        "id": "Q037",
+        "question": "What is the bond dissociation energy (D298) of the La-Y bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[176, 218]"
+    },
+    {
+        "id": "Q038",
+        "question": "What is the bond dissociation energy (D298) of the Sm-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[257.8, 287]"
+    },
+    {
+        "id": "Q039",
+        "question": "What is the bond dissociation energy (D298) of the Al-Se bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[305, 331]"
+    },
+    {
+        "id": "Q040",
+        "question": "What is the bond dissociation energy (D298) of the Kr-Ne bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[4.2238, 4.3962]"
+    },
+    {
+        "id": "Q041",
+        "question": "What is the bond dissociation energy (D298) of the Na-Na bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[73.3089, 76.3011]"
+    },
+    {
+        "id": "Q042",
+        "question": "What is the bond dissociation energy (D298) of the Au-In bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[280.28, 291.72]"
+    },
+    {
+        "id": "Q043",
+        "question": "What is the bond dissociation energy (D298) of the Mg-Mg bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[11.074, 11.526]"
+    },
+    {
+        "id": "Q044",
+        "question": "What is the bond dissociation energy (D298) of the Yb-Yb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[15.974, 16.626]"
+    },
+    {
+        "id": "Q045",
+        "question": "What is the bond dissociation energy (D298) of the Ca-S bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[314, 356]"
+    },
+    {
+        "id": "Q046",
+        "question": "What is the bond dissociation energy (D298) of the V-V bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[263.914, 274.686]"
+    },
+    {
+        "id": "Q047",
+        "question": "What is the bond dissociation energy (D298) of the Au-I bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[270.48, 281.52]"
+    },
+    {
+        "id": "Q048",
+        "question": "What is the bond dissociation energy (D298) of the Br-Ho bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[315.364, 328.236]"
+    },
+    {
+        "id": "Q049",
+        "question": "What is the bond dissociation energy (D298) of the N-Sb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[376, 544]"
+    },
+    {
+        "id": "Q050",
+        "question": "What is the bond dissociation energy (D298) of the Co-Nb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[261.6796, 272.3604]"
+    },
+    {
+        "id": "Q051",
+        "question": "What is the bond dissociation energy (D298) of the Te-Tm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[142, 222]"
+    },
+    {
+        "id": "Q052",
+        "question": "What is the bond dissociation energy (D298) of the Au-Br bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[192, 234]"
+    },
+    {
+        "id": "Q053",
+        "question": "What is the bond dissociation energy (D298) of the D-N bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[334.768, 348.432]"
+    },
+    {
+        "id": "Q054",
+        "question": "What is the bond dissociation energy (D298) of the Au-Ce bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[304, 340]"
+    },
+    {
+        "id": "Q055",
+        "question": "What is the bond dissociation energy (D298) of the Cd-H bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[67.62, 70.38]"
+    },
+    {
+        "id": "Q056",
+        "question": "What is the bond dissociation energy (D298) of the Nd-O bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[688.94, 717.06]"
+    },
+    {
+        "id": "Q057",
+        "question": "What is the bond dissociation energy (D298) of the Cl-K bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[424.34, 441.66]"
+    },
+    {
+        "id": "Q058",
+        "question": "What is the bond dissociation energy (D298) of the I-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[150, 234]"
+    },
+    {
+        "id": "Q059",
+        "question": "What is the bond dissociation energy (D298) of the B-Br bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[383.082, 398.718]"
+    },
+    {
+        "id": "Q060",
+        "question": "What is the bond dissociation energy (D298) of the O-Tb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[680.12, 707.88]"
+    },
+    {
+        "id": "Q061",
+        "question": "What is the bond dissociation energy (D298) of the Al-Cr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[218.442, 227.358]"
+    },
+    {
+        "id": "Q062",
+        "question": "What is the bond dissociation energy (D298) of the Pb-Sb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[151, 172]"
+    },
+    {
+        "id": "Q063",
+        "question": "What is the bond dissociation energy (D298) of the Er-O bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[593.88, 618.12]"
+    },
+    {
+        "id": "Q064",
+        "question": "What is the bond dissociation energy (D298) of the H-Pt bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[323.4, 336.6]"
+    },
+    {
+        "id": "Q065",
+        "question": "What is the bond dissociation energy (D298) of the Au-Dy bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[235, 283]"
+    },
+    {
+        "id": "Q066",
+        "question": "What is the bond dissociation energy (D298) of the Cl-Ni bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[364.854, 379.746]"
+    },
+    {
+        "id": "Q067",
+        "question": "What is the bond dissociation energy (D298) of the Ar-Kr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[5.0078, 5.2122]"
+    },
+    {
+        "id": "Q068",
+        "question": "What is the bond dissociation energy (D298) of the F-La bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[641.8, 676.2]"
+    },
+    {
+        "id": "Q069",
+        "question": "What is the bond dissociation energy (D298) of the C-V bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[399, 447]"
+    },
+    {
+        "id": "Q070",
+        "question": "What is the bond dissociation energy (D298) of the Rh-Y bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[435, 457]"
+    },
+    {
+        "id": "Q071",
+        "question": "What is the bond dissociation energy (D298) of the Ge-Pb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[138.4, 152.2]"
+    },
+    {
+        "id": "Q072",
+        "question": "What is the bond dissociation energy (D298) of the Hf-N bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[505, 565]"
+    },
+    {
+        "id": "Q073",
+        "question": "What is the bond dissociation energy (D298) of the D-K bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[178.752, 186.048]"
+    },
+    {
+        "id": "Q074",
+        "question": "What is the bond dissociation energy (D298) of the I-Pr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[300.076, 312.324]"
+    },
+    {
+        "id": "Q075",
+        "question": "What is the bond dissociation energy (D298) of the Br-Fe bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[159, 327]"
+    },
+    {
+        "id": "Q076",
+        "question": "What is the bond dissociation energy (D298) of the Mg-O bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[351, 365.4]"
+    },
+    {
+        "id": "Q077",
+        "question": "What is the bond dissociation energy (D298) of the Ar-Hg bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[5.2136, 5.4264]"
+    },
+    {
+        "id": "Q078",
+        "question": "What is the bond dissociation energy (D298) of the Ag-Ga bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[142, 176]"
+    },
+    {
+        "id": "Q079",
+        "question": "What is the bond dissociation energy (D298) of the In-P bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[189.5, 206.3]"
+    },
+    {
+        "id": "Q080",
+        "question": "What is the bond dissociation energy (D298) of the C-N bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[735, 765]"
+    },
+    {
+        "id": "Q081",
+        "question": "What is the bond dissociation energy (D298) of the Pr-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[306, 346]"
+    },
+    {
+        "id": "Q082",
+        "question": "What is the bond dissociation energy (D298) of the C-U bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[440, 470]"
+    },
+    {
+        "id": "Q083",
+        "question": "What is the bond dissociation energy (D298) of the Au-B bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[357.3, 378.3]"
+    },
+    {
+        "id": "Q084",
+        "question": "What is the bond dissociation energy (D298) of the Se-Te bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[287.434, 299.166]"
+    },
+    {
+        "id": "Q085",
+        "question": "What is the bond dissociation energy (D298) of the Au-Cl bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[267, 293]"
+    },
+    {
+        "id": "Q086",
+        "question": "What is the bond dissociation energy (D298) of the Se-Sm bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[316.4, 345.6]"
+    },
+    {
+        "id": "Q087",
+        "question": "What is the bond dissociation energy (D298) of the Se-Se bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[323.89, 337.11]"
+    },
+    {
+        "id": "Q088",
+        "question": "What is the bond dissociation energy (D298) of the Cl-Tl bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[365.344, 380.256]"
+    },
+    {
+        "id": "Q089",
+        "question": "What is the bond dissociation energy (D298) of the F-Si bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[559.4, 593.4]"
+    },
+    {
+        "id": "Q090",
+        "question": "What is the bond dissociation energy (D298) of the Cr-Cr bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[146, 158]"
+    },
+    {
+        "id": "Q091",
+        "question": "What is the bond dissociation energy (D298) of the Br-Y bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[397, 565]"
+    },
+    {
+        "id": "Q092",
+        "question": "What is the bond dissociation energy (D298) of the Cd-K bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[7.154, 7.446]"
+    },
+    {
+        "id": "Q093",
+        "question": "What is the bond dissociation energy (D298) of the Cd-F bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[284, 326]"
+    },
+    {
+        "id": "Q094",
+        "question": "What is the bond dissociation energy (D298) of the Au-Rb bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[238.14, 247.86]"
+    },
+    {
+        "id": "Q095",
+        "question": "What is the bond dissociation energy (D298) of the In-Se bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[230.6, 259.8]"
+    },
+    {
+        "id": "Q096",
+        "question": "What is the bond dissociation energy (D298) of the C-S bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[699.034, 727.566]"
+    },
+    {
+        "id": "Q097",
+        "question": "What is the bond dissociation energy (D298) of the Zn-Zn bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[15.9, 28.5]"
+    },
+    {
+        "id": "Q098",
+        "question": "What is the bond dissociation energy (D298) of the Ni-Ni bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[199.92, 208.08]"
+    },
+    {
+        "id": "Q099",
+        "question": "What is the bond dissociation energy (D298) of the Ge-Si bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[291.06, 302.94]"
+    },
+    {
+        "id": "Q100",
+        "question": "What is the bond dissociation energy (D298) of the Ag-Mn bond in a diatomic molecule, in kJ/mol? ONLY output a single numerical value, without units or explanation.",
+        "images": [],
+        "correct_answer": "[78.2, 120.2]"
+    }
+]
