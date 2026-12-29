@@ -34,8 +34,8 @@ ROOT = Path(__file__).resolve().parent
 IMAGE_DIR = ROOT / "image"
 
 client = OpenAI(
-    api_key="sk-ws-H.XLPRMIR.Cn3p.MEUCIQCJN3flS_YzvvgLKv5DxugsFRthE7Qxp6NJ3f2f2CUDmQIgU9M-2fN-8MdF7yzQgrRUmrLlvxDGaSERMO8ADO2ll1g",
-    base_url="https://maas.qianwenaiapi.com/compatible-mode/v1",
+    api_key="",
+    base_url="",
     timeout=180,
     max_retries=2,
 )
@@ -58,7 +58,7 @@ TEMPERATURE = 0.5
 JUDGE_TEMPERATURE = None
 
 # Dataset file used for this run
-DATASET_FILE = "dataset_2.json"
+DATASET_FILE = "question.json"
 
 # Number of repetitions
 REPEAT = 3
