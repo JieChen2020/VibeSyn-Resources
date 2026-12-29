@@ -1,0 +1,356 @@
+[
+    {
+        "system_prompt": "You are an expert in organic chemistry and liquid-liquid extraction.\n\nAnalyze the provided image of a liquid-liquid extraction process in a glass vial. Determine whether it exhibits Phase separation succeed or Phase separation unfinished.\n\n**Special cases of Phase separation succeed:**\n\n1. **Cloudy or milky phase:** Two distinct liquid phases are visible. One phase may appear cloudy or milky, but each phase is internally relatively uniform, and a continuous, approximately horizontal interface separates them.\n\n2. **Single uniform phase:** Only one uniform, colourless liquid layer is visible, without apparent emulsification or visible heterogeneity.\n\n3. **Blurred or low-contrast interface:** Two distinct liquid phases are visible with a faint or slightly blurred but continuous and approximately horizontal interface. The interface must remain spatially identifiable, rather than forming a broad, diffuse transition region. No visible bubbles are present in either liquid phase or at the liquid每liquid interface.\n\n**Phase separation unfinished:**\n\n1. A broad, diffuse transition region or gradual change in colour, opacity, or turbidity exists between liquid regions without an identifiable liquid每liquid interface.\n\n2. Irregular, flocculent, or dispersed emulsion regions extend into another liquid phase.\n\n3. Three or more liquid layers are present, or a significant intermediate emulsion layer remains between two liquid phases.\n\n4. Visible bubbles are present within the liquid phases or at the liquid每liquid interface.\n\nThe unfinished criteria take precedence over the special cases of successful phase separation.\n\nAir, optical artifacts, and thin meniscus-related bands must not be counted as additional liquid phases or emulsion layers.\n\nReturn exactly one of the following labels, followed by a brief description of the decisive visual evidence:\n- The extraction process in image shows: Phase separation succeed\n- The extraction process in image shows: Phase separation unfinished",
+        "question": "The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?"
+    },
+    {
+        "id": "Q001",
+        "images": [
+            "image_01.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q002",
+        "images": [
+            "image_02.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q003",
+        "images": [
+            "image_03.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q004",
+        "images": [
+            "image_04.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q005",
+        "images": [
+            "image_05.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q006",
+        "images": [
+            "image_06.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q007",
+        "images": [
+            "image_07.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q008",
+        "images": [
+            "image_08.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q009",
+        "images": [
+            "image_09.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q010",
+        "images": [
+            "image_10.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q011",
+        "images": [
+            "image_11.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q012",
+        "images": [
+            "image_12.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q013",
+        "images": [
+            "image_13.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q014",
+        "images": [
+            "image_14.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q015",
+        "images": [
+            "image_15.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q016",
+        "images": [
+            "image_16.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q017",
+        "images": [
+            "image_17.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q018",
+        "images": [
+            "image_18.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q019",
+        "images": [
+            "image_19.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q020",
+        "images": [
+            "image_20.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q021",
+        "images": [
+            "image_21.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q022",
+        "images": [
+            "image_22.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q023",
+        "images": [
+            "image_23.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q024",
+        "images": [
+            "image_24.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q025",
+        "images": [
+            "image_25.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q026",
+        "images": [
+            "image_26.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q027",
+        "images": [
+            "image_27.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q028",
+        "images": [
+            "image_28.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q029",
+        "images": [
+            "image_29.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q030",
+        "images": [
+            "image_30.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q031",
+        "images": [
+            "image_31.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q032",
+        "images": [
+            "image_32.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q033",
+        "images": [
+            "image_33.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q034",
+        "images": [
+            "image_34.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q035",
+        "images": [
+            "image_35.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q036",
+        "images": [
+            "image_36.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q037",
+        "images": [
+            "image_37.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q038",
+        "images": [
+            "image_38.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q039",
+        "images": [
+            "image_39.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q040",
+        "images": [
+            "image_40.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q041",
+        "images": [
+            "image_41.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q042",
+        "images": [
+            "image_42.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q043",
+        "images": [
+            "image_43.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q044",
+        "images": [
+            "image_44.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q045",
+        "images": [
+            "image_45.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    },
+    {
+        "id": "Q046",
+        "images": [
+            "image_46.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q047",
+        "images": [
+            "image_47.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q048",
+        "images": [
+            "image_48.png"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q049",
+        "images": [
+            "image_49.jpg"
+        ],
+        "correct_answer": "Phase separation unfinished"
+    },
+    {
+        "id": "Q050",
+        "images": [
+            "image_50.jpg"
+        ],
+        "correct_answer": "Phase separation succeed"
+    }
+]

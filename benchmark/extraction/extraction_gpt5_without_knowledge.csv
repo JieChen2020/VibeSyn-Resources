@@ -1,0 +1,533 @@
+﻿model,question_id,run,question,correct_answer,model_answer,score,reason,status,error
+gpt-5-2025-08-07,Q001,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture shows a broad, cloudy “rag layer” with no sharp interface and only a small clear region at the bottom. The turbidity indicates an emulsion—fine droplets or suspended solids are dispersed between the phases—so two clean, distinct layers have not yet formed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q001,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The liquid is still turbid with a milky/emulsion layer and flocculent material at the interface. There is no sharp, clear boundary between two distinct layers; droplets remain dispersed, indicating the phases have not yet fully coalesced and separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q001,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture is still turbid with a thick, cloudy emulsion and no sharp, clear boundary between two transparent layers. In a successful separation you would see two distinct, clear phases. The milky middle/upper region shows dispersed droplets that have not yet coalesced, indicating separation is still in progress (or an emulsion has formed).",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q002,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, distinct layers with a sharp interface. Instead there is a broad, cloudy region and a color gradient, indicating an emulsion (droplets of one phase dispersed in the other). More time or an emulsion?breaking step is needed for complete separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q002,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids have not formed clean, transparent layers with a sharp interface. The lower portion is still cloudy and there is a diffuse boundary between layers, indicating an emulsion/suspended droplets remain. Let it stand longer or break the emulsion (e.g., salt/brine, gentle mixing, or centrifugation) to complete the separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q002,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids have not formed two clear, transparent layers with a sharp interface. The lower portion is cloudy and there is a diffuse boundary, indicating an emulsion (droplets of one phase dispersed in the other). A successful separation would show two clear layers with a clean meniscus.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q003,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a single, uniformly turbid orange column with no sharp, clear boundary between two layers. This indicates an emulsion (dispersed droplets of one solvent in the other) rather than two separated phases. A successful separation would show two clear layers with a distinct interface.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q003,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is no sharp, horizontal interface between two layers. The liquid appears uniformly cloudy/orange throughout, indicating an emulsion (dispersed droplets of one phase in the other) rather than two clear, immiscible layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q003,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is no clear, sharp interface between two layers. The whole column looks uniformly cloudy/orange, indicating an emulsion or finely dispersed droplets rather than two distinct, clear phases. If separation had succeeded, two clear layers with a visible boundary would be present.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q004,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two clear, immiscible layers are visible with a sharp, well-defined interface and no milky/emulsified band, indicating the phases have separated completely.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q004,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two immiscible layers are clearly visible with a sharp, horizontal interface and little/no cloudy emulsion between them. The upper (orange) and lower (clear) phases are optically distinct, indicating the liquids have separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q004,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two immiscible layers are clearly visible with a sharp, flat interface—an amber upper layer and a nearly colorless lower layer. There is no milky or gelatinous emulsion band between them, indicating the phases have separated cleanly.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q005,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a turbid, cloudy band between the top (orange) and bottom (paler) layers. That hazy middle zone is an emulsion—fine droplets of one phase dispersed in the other—so there isn’t a sharp, clear interface between two fully separated layers. A successful separation would show two clear layers with a distinct boundary and no emulsified middle layer.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q005,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, turbid band between the upper and lower layers rather than a sharp, clear interface. This indicates an emulsion/dispersion of one solvent in the other, so the two immiscible phases have not fully separated yet. A successful separation would show two clear layers with a distinct boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q005,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids have not formed a sharp, clear interface. There is a cloudy/turbid band in the middle (an emulsion) and a color/clarity gradient, showing droplets of one phase still dispersed in the other rather than two clean layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q006,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two distinct, clear liquid layers are visible with a sharp horizontal interface (the denser phase at the bottom, the lighter at the top). There is no milky or cloudy “rag layer” between them, which would indicate an emulsion and incomplete separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q006,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: You can see a sharp, horizontal interface (the thin brown/orange band) between two clear layers in the tube—an upper and a lower phase—without a broad cloudy/emulsion zone. A distinct, flat boundary like this indicates the two immiscible liquids have separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q006,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: There is no sharp, clear boundary between two layers. The liquid column is still hazy and shows a broad, colored band/interfacial region (with thin bands near the top and bottom), indicating an emulsion of one phase dispersed in the other. A successful separation would show two transparent layers with a crisp interface.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q007,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The mixture is largely turbid/opaque, showing a broad emulsion band rather than two clear layers.
+- There is no sharp, well-defined interface; only very thin clearer zones at top/bottom.
+- The suspended droplets indicate the two solvents have not yet coalesced into separate phases.
+
+Allow more time or break the emulsion (e.g., add brine/salt, gentle swirling, or centrifuge) to achieve clear, distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q007,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a broad, cloudy/brown emulsified band with no sharp, clear interface between two distinct layers. In a successful separation you’d see two transparent phases with a crisp boundary; here droplets are still dispersed between the phases (emulsion), so settling is not complete.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q007,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a broad, cloudy “rag layer” without a sharp boundary between two clear layers. This turbidity indicates an emulsion—fine droplets of one phase dispersed in the other—so the organic and aqueous phases haven’t fully coalesced yet. In a successful separation you’d see two distinct, clear layers with a crisp interface.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q008,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, distinct layers. Instead, there is a cloudy, turbid mixture with an emulsion band and suspended droplets (rings) of one phase in the other, and no sharp meniscus. This indicates the phases have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q008,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube contents are still turbid and show an emulsion—there is no sharp, clear boundary between two transparent layers. You can see a hazy band and dispersed droplets throughout the bulk, indicating one phase is still finely dispersed in the other and has not coalesced into a distinct layer. In a successful separation you would see two clear layers with a straight interface.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q008,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture is still cloudy with dispersed droplets/emulsion throughout the tube and there is no sharp, clear boundary between two layers. A very thin band near the top shows some coalescence, but the bulk remains emulsified, indicating the phases have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q009,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The two layers are not clear and there is a diffuse, cloudy band/emulsion at the interface (and a thin emulsion ring near the top). A successful separation would show two transparent layers with a sharp, well-defined boundary; here, droplets of one phase are still dispersed in the other.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q009,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason:
+- A successful extraction shows two clear layers with a sharp, clean interface. In the image the interface is diffuse, both layers are hazy, and there is a thin, creamy band (emulsion/third phase) at the top. This indicates droplets of one phase are still dispersed in the other, so the liquids have not completely separated yet.
+
+Tip: allow more settling time or break the emulsion (e.g., add brine, gentle swirling, centrifuge, or a small amount of alcohol) before decanting.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q009,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The liquid is still cloudy and the interface is diffuse, with a thin “rag/emulsion layer” visible rather than a sharp boundary between two clear layers. Fine droplets are suspended in both phases, indicating that the two liquids have not completely disengaged yet.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q010,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- There is a thick, cloudy “rag” layer and many dispersed droplets across the interface. 
+- The boundary between the two liquids is diffuse, not a sharp clear meniscus. 
+- A successful separation would show two clear, distinct layers with no emulsion.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q010,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The two liquids do not form two clear, distinct layers.
+- There is a broad, cloudy/emulsion band and droplets of one phase dispersed in the other, with a diffuse interface instead of a sharp meniscus.
+
+This indicates an emulsion is still present; additional settling time or an emulsion?breaking step is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q010,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture still shows a broad, cloudy/emulsified region with many droplets dispersed through the upper layer and a diffuse, hazy interface. A successful separation would show two clear, transparent layers with a sharp boundary. Here an emulsion persists (likely from vigorous mixing, surfactants/solids), so the phases have not yet fully coalesced.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q011,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation succeed.
+
+Reason: Two immiscible layers are clearly visible—a clear upper layer and a green lower layer—with a sharp, well?defined interface and no cloudy emulsion band. The thin rings you see are just the air–liquid meniscus (top) and the liquid–liquid boundary (middle), indicating the phases have separated cleanly.",0,"Predicted Phase separation succeed, expected Phase separation unfinished.",success,
+gpt-5-2025-08-07,Q011,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface is not a clean, flat boundary. There is a cloudy/emulsion layer with a “dome” of droplets at the interface between the clear upper phase and the green lower phase. In a successful separation you would see two clear layers with a sharp, horizontal boundary; here emulsified droplets are still present and have not coalesced.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q011,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear layers with a sharp, flat interface. Instead there is a cloudy/emulsion band at the interface and droplets (a dome-like drop) of one phase are still dispersed in the other, indicating the phases have not fully coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q012,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The tube shows a cloudy, droplet?filled region and no sharp, clean boundary between two clear layers. 
+- There is an emulsion/rag layer (greenish, turbid zone with dispersed droplets), indicating that the two liquids have not fully coalesced into separate phases yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q012,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a clear upper layer but the lower portion is turbid with many small droplets—an emulsion. There is no sharp, clean interface between two transparent layers; one phase is still dispersed in the other and has not coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q012,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear layers with a sharp, flat interface. The lower part remains cloudy/green with many dispersed droplets (an emulsion), and there is a scum/emulsion band near the top. This indicates one phase is still suspended in the other and has not completely coalesced.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q013,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: Although two clear layers are present, there is a cloudy band at their interface  an emulsion of one phase dispersed in the other. A successful separation would show a sharp, clean boundary with no milky layer.
+Evaluation skipped (answer only)",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q013,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason:
+- There is no sharp, horizontal interface between two liquid layers. Instead the tube shows a cloudy, diffuse region (emulsion) with no clear boundary, indicating fine droplets of one phase still dispersed in the other.
+- Successful separation would show two clear, transparent layers with a distinct line between them.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q013,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished
+
+Reason: The tube shows a cloudy, turbid column without a sharp, clear interface between two distinct layers. This indicates an emulsion/droplet dispersion still present, so the organic and aqueous phases have not fully separated yet. A successful separation would display two clear layers with a well-defined boundary.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q014,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two layers are cloudy and the interface is diffuse, with an emulsion/interfacial band present. A successful separation would show two clear layers with a sharp boundary; here fine droplets of one phase are still dispersed in the other, so more settling/centrifugation or breaking the emulsion is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q014,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is diffuse and cloudy, with an emulsion layer (droplets of one phase dispersed in the other). A successful separation would show two clear, sharply defined layers; here the interfacial zone is broad and turbid, indicating incomplete settling.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q014,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is not sharp; there is a wide, cloudy/green “rag layer” indicating an emulsion with droplets of one phase dispersed in the other. In a successful separation you would see two clear layers with a distinct boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q015,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show a sharp, clear boundary between two continuous layers. Instead, there is a turbid zone with many round droplets at the interface, indicating an emulsion/entrainment of one phase within the other. The phases have not fully coalesced, so separation isn’t complete.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q015,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface shows many spherical droplets/emulsion between the two layers rather than a sharp, clear boundary. One phase is still dispersed as droplets in the other, indicating incomplete coalescence and separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q015,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is an emulsion/rag layer at the interface—visible as many small droplets and a cloudy band rather than a sharp, flat boundary between two clear layers. The droplets show one phase is still dispersed in the other, so the liquids have not fully coalesced into separate phases yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q016,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason:
+- The interface between the two layers is not sharp and the lower layer is cloudy, indicating an emulsion with dispersed droplets still present. In a successful separation both layers would be clear with a distinct, sharp boundary.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q016,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is not sharp and the lower phase appears turbid, showing an emulsion/dispersed droplets. A successful separation would give two clear layers with a crisp boundary. Allow more time or break the emulsion (e.g., salt/brine, drying agent, centrifuge) to finish the separation.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q016,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is not sharp and the lower phase appears turbid, showing an emulsion/dispersed droplets. A successful separation would give two clear layers with a crisp boundary. Allow more time or break the emulsion (e.g., salt/brine, drying agent, centrifuge) to finish the separation.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q017,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, distinct layers with a sharp interface. Instead the liquid is cloudy with a diffuse, graded boundary, indicating an emulsion (dispersed droplets) is still present. More time or an emulsion?breaking step (e.g., brine, gentle mixing, centrifugation) is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q017,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, turbid region with a color gradient rather than two clear layers with a sharp interface. The diffuse boundary and suspended droplets indicate an emulsion is still present, so the aqueous and organic phases have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q017,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids do not show a sharp, clear interface. The boundary is diffuse and cloudy with a color gradient, indicating an emulsion (droplets of one phase dispersed in the other). In a successful separation you would see two clear layers with a distinct meniscus.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q018,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The tube is uniformly cloudy with dispersed droplets and no sharp, horizontal interface between two clear layers. 
+- This turbidity indicates an emulsion; the organic and aqueous phases are still mixed rather than separated into distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q018,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube is uniformly cloudy with no sharp boundary between two clear layers. The turbidity indicates dispersed droplets (an emulsion) rather than two settled phases. You’d need more time or an emulsion?breaking step (e.g., add brine, gentle mixing, or centrifuge) to obtain two distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q018,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The liquid is uniformly turbid and cloudy with suspended droplets; there is no sharp, clear interface between two layers.
+- This appearance indicates an emulsion is still present and the two immiscible phases have not yet settled out into distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q019,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The liquid is uniformly cloudy/turbid and contains many fine droplets; there is no sharp, clear boundary between two distinct layers.
+- A thin milky band at the top looks like an emulsion/foam, not a separate clear phase.
+
+This indicates the two liquids are still emulsified and have not fully settled into separate layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q019,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube contents are cloudy and show an emulsion (dispersed droplets throughout the column) with no sharp, clear boundary between two transparent layers. In a successful separation you would see two clear layers with a distinct interface; here the phases have not coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q019,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube contents are milky/turbid with no sharp, clear boundary between two layers. This indicates an emulsion—fine droplets of one solvent dispersed in the other—so the two immiscible phases have not yet coalesced into distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q020,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The contents are still cloudy and show dispersed droplets (an emulsion). There is no sharp, clear interface between two layers; one phase remains suspended in the other, so the phases have not fully coalesced into separate layers yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q020,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The liquid in the tube is cloudy and shows no sharp, clear interface between two layers.
+- A droplet of one phase is still suspended in the other (emulsion), indicating the phases have not coalesced into distinct layers yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q020,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The liquid is still cloudy and contains dispersed droplets (emulsion) without a sharp, clear interface between two layers. The small droplet in the middle indicates one phase is still suspended in the other rather than having coalesced into a separate layer.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q021,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two distinct, clear layers are visible with a sharp, horizontal interface.
+- The upper layer (yellow-tinted, likely organic) is clearly separated from the lower, colorless aqueous layer.
+- There is no milky/emulsion band or suspended droplets at the interface, indicating the phases have finished disengaging.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q021,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two distinct, clear layers are visible with a sharp, horizontal interface.
+- The upper layer (yellow-tinted, likely organic) is clearly separated from the lower, colorless aqueous layer.
+- There is no milky/emulsion band or suspended droplets at the interface, indicating the phases have finished disengaging.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q021,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two distinct, clear layers are visible with a sharp, horizontal interface.
+- The upper layer (yellow-tinted, likely organic) is clearly separated from the lower, colorless aqueous layer.
+- There is no milky/emulsion band or suspended droplets at the interface, indicating the phases have finished disengaging.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q022,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The liquid appears milky/turbid with many small dispersed droplets and no sharp, clear interface between two layers. This indicates an emulsion is still present, so the two immiscible phases have not completely separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q022,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The liquid is still cloudy with many dispersed droplets (an emulsion) and there is no sharp, clear interface between two distinct layers. A successful separation would show two clear layers with a well-defined boundary; here the phases are still mixed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q022,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The liquid is cloudy and contains many dispersed droplets/bubbles, forming an emulsion band rather than two clear layers.
+- There is no sharp, well-defined interface between an upper and a lower phase. A successful separation would show two transparent layers with a crisp boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q023,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two clear, immiscible layers are visible—a lighter, nearly colorless upper layer and a darker green lower layer—with a sharp, well-defined interface. There is no broad, cloudy emulsion layer; the thin band at the interface is just the boundary between the phases, indicating separation has completed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q023,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two immiscible layers are clearly visible with a sharp, horizontal interface.
+- There is no thick, cloudy emulsion band between the layers; the boundary is clean, so the phases have separated and can be decanted.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q023,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two immiscible layers are clearly visible with a sharp, horizontal interface—an upper clear layer and a lower green layer—with no broad, cloudy emulsion band between them. This indicates the phases have separated cleanly.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q024,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface is a broad, cloudy band and the lower layer contains many small droplets (emulsion) of the other phase. A successful separation would show two clear layers with a sharp, clean meniscus. Here the phases are still emulsified and need more time or demulsification (e.g., brine, gentle mixing, or centrifugation).",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q024,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a broad, cloudy emulsion layer with many dispersed droplets and a diffuse interface between the two liquids. A successful separation would show two clear layers with a sharp boundary. The emulsion indicates that the phases have not fully separated yet (likely due to vigorous mixing or emulsifying impurities), so more time or an emulsion?breaking step is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q024,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The two liquids do not show a sharp, clear interface. Instead there is a broad, cloudy/emulsified zone and many small droplets of one phase dispersed in the other (especially in the lower layer). This indicates an emulsion is still present and the phases have not fully clarified. Allow more time or break the emulsion (e.g., salt/brine, gentle swirling, centrifugation) to complete separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q025,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a broad, cloudy interfacial band (emulsion) between a clear upper layer and a dark lower layer. A successful separation would display two clear layers with a sharp boundary; here droplets are still dispersed at the interface, so the phases have not fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q025,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a broad, turbid emulsion band with a gradual color change between the top and bottom layers, not a sharp, clear interface. In a successful separation two clear layers with a distinct boundary would be visible.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q025,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, turbid band between the upper and lower liquids, with a diffuse interface rather than a sharp, clear meniscus. This indicates an emulsion/intermediate layer with droplets still suspended, so the two phases have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q026,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two solvents have not formed a sharp, clear boundary. There is a thick, cloudy interfacial region and suspended streaks/droplets (emulsion), and the lower phase remains turbid. In a successful separation, both layers would be clear with a distinct meniscus between them.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q026,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is not sharp and there is a cloudy, emulsified “rag layer,” especially in the lower, brown phase. Only the top layer looks clear; the bottom remains turbid with suspended droplets, indicating the two phases have not fully demixed yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q026,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two solvents have not formed a sharp, clear boundary. There is a thick, cloudy interfacial region and suspended streaks/droplets (emulsion), and the lower phase remains turbid. In a successful separation, both layers would be clear with a distinct meniscus between them.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q027,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished
+
+Reason:
+- The tube shows many small spherical droplets dispersed through the column and a cloudy, emulsion-like band rather than a sharp, flat boundary between two clear layers. 
+- This indicates one phase is still suspended in the other; the phases have not fully coalesced into two distinct layers yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q027,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- There is no sharp, flat interface between two clear layers. Instead you can see many dispersed droplets and a cloudy band at the boundary, indicating an emulsion.
+- The continuous phase still contains suspended droplets that have not coalesced, so the organic and aqueous phases have not fully separated yet.
+
+Allow more settling or use emulsion-breaking steps (e.g., add brine/salt, gentle agitation, centrifuge) to complete the separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q027,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows many dispersed droplets and a cloudy/emulsified band rather than two clear, continuous layers with a sharp interface. This indicates the two liquids are still emulsified and have not coalesced into separate phases yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q028,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two clear, immiscible layers are visible with a sharp, horizontal interface. There鈥檚 no broad, cloudy band or emulsion at the boundary, indicating the phases have settled and separated cleanly.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q028,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The liquid is uniformly cloudy with no sharp, clear interface between two layers. This turbidity indicates an emulsion or dispersion of one phase in the other; successful LLE would show two distinct, transparent layers separated by a clear boundary.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q028,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The tube shows a uniformly cloudy liquid with no sharp interface between two layers. This turbidity indicates an emulsion (dispersed droplets), so the organic and aqueous phases have not yet separated into clear, distinct layers.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q029,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The liquid is uniformly cloudy with no sharp, clear interface between two layers. The turbidity indicates an emulsion—droplets of one phase are still dispersed in the other—so the aqueous and organic phases have not fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q029,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, milky suspension with dispersed droplets and no sharp, horizontal interface between two clear layers. That turbidity indicates an emulsion; the organic and aqueous phases have not fully separated yet. A successful separation would show two distinct, clear layers with a crisp boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q029,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a uniformly cloudy/milky liquid with no sharp, well-defined boundary between two clear layers. The haze indicates an emulsion (dispersed droplets throughout), so the aqueous and organic phases have not fully separated yet. A successful separation would display two clear layers with a distinct interface.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q030,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, milky dispersion with many fine droplets and no sharp meniscus between two clear layers. This indicates an emulsion is present, so the aqueous and organic phases have not yet separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q030,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture is still cloudy with dispersed droplets and no sharp interface between two clear layers. This indicates an emulsion—likely from vigorous mixing or the presence of surfactants—so the aqueous and organic phases have not yet separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q030,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a uniformly turbid, bluish emulsion with no sharp, clear interface between two layers. Numerous small droplets/bubbles are dispersed throughout, indicating the organic and aqueous phases have not yet resolved into distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q031,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The bottom layer is cloudy/turbid, indicating a stable emulsion of one phase dispersed in the other. In a successful separation both layers would be clear with a sharp interface; here one phase still contains suspended droplets, so separation is not complete.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q031,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: One phase (the lower layer) is still cloudy/white, indicating an emulsion with fine droplets suspended. A successful separation would show two clear layers with a sharp, transparent interface; here, turbidity remains, so the phases have not fully separated yet.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q031,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The lower layer is milky/turbid, indicating an emulsion (fine droplets of one phase dispersed in the other). In a successful separation both layers are clear with a sharp interface; here, one phase hasn’t fully coalesced, so separation is not complete.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q032,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a uniformly cloudy, yellow dispersion without a sharp, horizontal interface between two clear layers. The turbidity indicates an emulsion with droplets of one phase dispersed in the other, meaning the organic and aqueous phases have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q032,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The liquid is uniformly cloudy and shows no sharp, clear interface between two layers.
+- The diffuse, turbid appearance indicates an emulsion with dispersed droplets still present, so the two immiscible phases have not yet fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q032,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a single, cloudy/yellow column without a sharp, horizontal interface. The turbidity indicates an emulsion—fine droplets of one phase dispersed in the other—so two clear, distinct layers have not yet formed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q033,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two distinct liquid layers are visible with a sharp, clean interface—a clear/colorless upper layer and a blue lower layer—indicating the immiscible phases have separated and there is no significant emulsion or rag layer remaining.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q033,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The lower (blue) phase is cloudy and the interface is hazy rather than a sharp, flat boundary. This indicates an emulsion—fine droplets of one solvent dispersed in the other—so the two liquids have not fully separated into clear layers yet.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q033,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two distinct liquid layers are visible with a sharp, horizontal interface—clear, colorless phase on top and a uniform blue phase below—indicating immiscible layers have separated. There is no cloudy interfacial band or emulsion that would signal unfinished separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q034,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two clear layers are visible with a sharp, horizontal interface—an upper, slightly green layer and a thinner, colorless lower layer. There is no cloudy emulsion band or dispersed droplets, indicating the phases have separated cleanly.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q034,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The vial shows a single, nearly uniform phase without a sharp meniscus separating two layers. The faint whitish band near the top suggests an emulsion/microdroplets rather than two clear, immiscible layers. In a successful separation, two distinct layers with a clear interface would be visible.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q034,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: There is no sharp, horizontal boundary between two clear layers. The liquid column looks essentially single-phase with a faint whitish band/emulsion near the surface, indicating dispersed droplets (an emulsion) rather than two separated phases. A successful separation would show two transparent layers with a clear interface.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q035,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The mixture is uniformly cloudy and shows many dispersed droplets with no sharp, clear boundary between two layers. This milky appearance indicates an emulsion; the organic and aqueous phases have not formed distinct, clear layers yet. A successful separation would show two transparent layers with a sharp interface.
+
+To complete separation, allow more time or break the emulsion (e.g., add brine/salt to the aqueous phase, gently swirl rather than shake, add a small amount of a co-solvent, or centrifuge).",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q035,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube contents are milky/turbid with dispersed droplets and no sharp, clear boundary between two layers—indicative of an emulsion rather than two clean, separated phases.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q035,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a milky, cloudy emulsion with dispersed droplets and no sharp, clear interface between two distinct layers. In a successful separation you would see two clear layers with a defined meniscus; here the phases are still emulsified and haven’t settled out yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q036,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, milky suspension with many tiny droplets and no sharp boundary between two clear layers. This indicates an emulsion—one phase is still dispersed in the other. A successful separation would show two transparent layers with a distinct interface.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q036,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The contents are cloudy with many fine droplets and no sharp, clear interface between two layers. This indicates an emulsion is still present, so the organic and aqueous phases have not yet separated into distinct layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q036,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a uniform, cloudy/milky dispersion with many fine droplets and no sharp, clear interface between two layers. This indicates an emulsion—one phase is still dispersed in the other—so the organic and aqueous layers have not yet separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q037,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is a cloudy, whitish emulsion layer with dispersed droplets near the interface, rather than a sharp, clear boundary between two layers. Successful liquid鈥搇iquid separation would show two distinct, clear layers; the visible emulsion indicates incomplete coalescence of the phases.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q037,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is a cloudy, whitish emulsion layer with dispersed droplets near the interface, rather than a sharp, clear boundary between two layers. Successful liquid鈥搇iquid separation would show two distinct, clear layers; the visible emulsion indicates incomplete coalescence of the phases.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q037,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is a cloudy, whitish emulsion layer with dispersed droplets near the interface, rather than a sharp, clear boundary between two layers. Successful liquid鈥搇iquid separation would show two distinct, clear layers; the visible emulsion indicates incomplete coalescence of the phases.
+Evaluation skipped (answer only)",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q038,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The vial shows a cloudy, milky band between the top clear layer and the bottom dark layer, and even a thin film at the top. This indicates an emulsion/third phase with dispersed droplets; a sharp, clear interface between only two layers has not formed yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q038,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clean, sharp layers. Instead there is a cloudy, turbid band between the clear upper layer and the colored lower layer, indicating an emulsion/third phase with dispersed droplets. Until this hazy interfacial layer collapses into two distinct, clear phases, separation is not complete.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q038,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The vial shows more than two layers—a clear upper layer, a cloudy/milky band in the middle, and a dense colored bottom layer. The cloudy middle band is an emulsion (dispersed micro?droplets), and the interface is not sharp. In a successful separation you would see two clear layers with a clean meniscus; here coalescence hasn’t completed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q039,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The tube shows a cloudy bulk phase with a dark “creamy” band at the interface—typical of an emulsion.
+- There is no sharp, clear boundary between two transparent layers; droplets of one phase are still dispersed in the other.
+- A successful separation would show two clear layers with a crisp meniscus. Here coalescence is incomplete, so more settling (or centrifugation/salt addition) is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q039,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The tube is uniformly cloudy/orange with no sharp, clear boundary between two layers. 
+- A successful separation would show two transparent layers with a distinct interface; here the liquids are still emulsified (interfacial band at the top and turbidity throughout), so the phases have not fully settled.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q039,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+- The tube shows a uniformly turbid, orange suspension without two clear, transparent layers.
+- There is only a faint hazy band near the top, indicating an emulsion at the interface; droplets of one phase are still dispersed in the other.
+- A successful separation would display a sharp, clear boundary between two distinct layers. Here, coalescence has not occurred yet (likely due to emulsifiers, vigorous mixing, or fine solids).",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q040,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason:
+There is no sharp, flat interface between two clear layers. Instead the tube shows a turbid, continuous gradient with a broad emulsified region (cloudy, orange) and dispersed droplets/solids near the bottom. This indicates the two immiscible solvents have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q040,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is no sharp, clear interface between two immiscible layers. The tube shows a cloudy, turbid column with a color gradient and dispersed droplets/solids, indicating an emulsion. In a successful separation you would see two transparent layers with a crisp boundary; here the phases are still mixed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q040,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, graded orange mixture with an emulsion band and dispersed droplets, especially toward the bottom, rather than two clear, transparent layers with a sharp interface. This indicates the aqueous and organic phases haven’t coalesced into separate layers yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q041,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube is uniformly cloudy with many small droplets dispersed throughout and no sharp, clear interface between two layers. This indicates an emulsion; the two immiscible liquids have not yet separated into distinct, transparent phases.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q041,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube is turbid and filled with many fine droplets (an emulsion), and there is no sharp, clear boundary between two transparent layers. In a successful separation you would see two clear, distinct phases; here the dispersed microdroplets show the phases have not yet coalesced.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q041,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a cloudy, milky dispersion with many small droplets and no sharp, clear boundary between two transparent layers. This indicates an emulsion is still present and the two immiscible liquids have not fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q042,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, transparent layers with a sharp, flat interface. Instead the liquid is cloudy and the “boundary” is diffuse, indicating an emulsion—droplets of one phase remain suspended in the other. Let it stand longer or break the emulsion (e.g., salt/brine, gentle mixing, centrifuge) to complete separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q042,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show a sharp, flat interface between two clear layers. Instead there is a hazy, irregular band in the middle indicating an emulsion—droplets of one phase are still dispersed in the other. The phases need more time or demulsification (e.g., salt/brine, centrifugation, or a small amount of a co?solvent) to fully separate.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q042,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface between the two liquids is diffuse and there is a cloudy, milky “rag layer” indicating an emulsion with dispersed droplets. A successful separation would show two clear layers with a sharp boundary. Here, the turbidity and fuzzy interface show the phases have not fully demixed yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q043,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, transparent layers with a sharp interface. Instead the bulk of the liquid is cloudy/hazy with streaks, indicating an emulsion—fine droplets of one solvent remain dispersed in the other. Only a small colored layer is beginning to collect at the bottom, so the phases have not fully coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q043,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, transparent layers with a sharp interface. Instead the bulk of the liquid is cloudy/hazy with streaks, indicating an emulsion—fine droplets of one solvent remain dispersed in the other. Only a small colored layer is beginning to collect at the bottom, so the phases have not fully coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q043,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube does not show two clear, transparent layers with a sharp interface. Instead the bulk of the liquid is cloudy/hazy with streaks, indicating an emulsion—fine droplets of one solvent remain dispersed in the other. Only a small colored layer is beginning to collect at the bottom, so the phases have not fully coalesced yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q044,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: The contents of the vial appear as one continuous, uniform liquid with no sharp, horizontal liquid鈥搇iquid interface. In a successful liquid鈥搇iquid extraction you would see two distinct layers separated by a clear boundary; that is not visible here (the faint bands are reflections/meniscus, not an interphase).
+Evaluation skipped (answer only)",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q044,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two immiscible layers are clearly visible with a sharp, well?defined interface.
+- Both layers are transparent with no cloudy “rag layer” or dispersed droplets that would indicate an emulsion or incomplete coalescence. The slight curvature at the boundary is just the meniscus due to surface tension.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q044,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation unfinished.
+
+Reason: Although a horizontal interface is visible, a lens?shaped droplet of one phase is still trapped in the other just below the interface (a droplet/emulsion). Complete separation should show two continuous, clear layers with a single flat interface and no droplets remaining.",0,"Predicted Phase separation unfinished, expected Phase separation succeed.",success,
+gpt-5-2025-08-07,Q045,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two transparent, immiscible layers are present with a sharp, horizontal interface.
+- No cloudy, milky, or streaky emulsion band is seen at the interface; both layers are clear and uniform.
+- The color difference between the layers simply reflects different solute distributions, not incomplete separation.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q045,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two immiscible layers are clearly visible with a sharp, horizontal interface. The top (darker yellow) layer and the bottom (paler) layer are both transparent and distinct, with no broad milky band indicative of an emulsion. Any slight haze right at the boundary is minimal and will clear with a short additional settling time.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q045,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason:
+- Two distinct, clear liquid layers are visible.
+- The interface between them is sharp and well-defined, with no cloudy or milky emulsion band.
+- Each layer is homogeneous (uniform color and clarity), indicating that droplets of the other phase are not dispersed within them.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q046,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface is not a sharp, clear boundary. There is a turbid, foamy “rag layer” with many fine droplets at the interface and some droplets still dispersed in the bulk phases. This emulsion shows that the two liquids have not completely separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q046,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids have not formed a sharp, clean interface. There is a thick, cloudy “rag layer” at the boundary with many entrained droplets (emulsion), indicating that portions of each phase are still dispersed in the other. A successful separation would show two clear layers with a distinct, flat boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q046,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The interface is not a sharp, clear boundary. There is a turbid, foamy “rag layer” with many fine droplets at the interface and some droplets still dispersed in the bulk phases. This emulsion shows that the two liquids have not completely separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q047,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a milky, turbid band and dispersed droplets at the interface, with the lower phase still cloudy. A successful separation would show two clear layers with a sharp boundary; the visible emulsion/third phase indicates the layers have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q047,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The two liquids have not formed two clear layers with a sharp interface. The lower layer is still cloudy and contains dispersed droplets, and there is an emulsion band at the interface. A successful separation would show two transparent layers with a clean, well-defined boundary.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q047,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a milky, turbid band and dispersed droplets at the interface, with the lower phase still cloudy. A successful separation would show two clear layers with a sharp boundary; the visible emulsion/third phase indicates the layers have not fully separated yet.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q048,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: Although two layers are visible, there are many fine droplets/white specks just below the interface, indicating an emulsion and entrained droplets of one phase in the other. A clean, sharp interface without suspended droplets is not yet achieved; more time (or demulsification steps) is needed.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q048,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: Although two layers are starting to form, there is an emulsion/dispersion visible—numerous small droplets forming a cloudy band in the lower portion. A successful separation should show two clear layers with a sharp, clean interface and no suspended droplets.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q048,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: Although two layers are starting to form, there is an emulsion/dispersion visible—numerous small droplets forming a cloudy band in the lower portion. A successful separation should show two clear layers with a sharp, clean interface and no suspended droplets.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q049,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is no sharp interface between two clear layers. The liquid in the tube is milky/turbid, indicating an emulsion with dispersed droplets rather than two separated phases. The phases have not yet coalesced into distinct aqueous and organic layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q049,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: The tube shows a turbid, uniform column without a sharp interface between two layers. There is a “rag layer”/emulsion (hazy, orange) and dispersed droplets/solids near the bottom, indicating the two liquids are still emulsified and have not settled into distinct phases.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q049,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation unfinished,"Phase separation unfinished.
+
+Reason: There is no sharp interface between two clear layers. The liquid in the tube is milky/turbid, indicating an emulsion with dispersed droplets rather than two separated phases. The phases have not yet coalesced into distinct aqueous and organic layers.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q050,1,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed
+
+Reason:
+- Two clear, immiscible layers are visible with a sharp horizontal interface (a thin upper layer and a thicker lower layer).
+- The liquids are transparent and there is no cloudy emulsion band, indicating the phases have fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q050,2,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two clear liquid layers are visible with a sharp, horizontal interface (a thin upper layer over a larger lower layer). There is no cloudy emulsion band or suspended droplets, indicating the organic and aqueous phases have fully separated.",1,Predicted label matches reference.,success,
+gpt-5-2025-08-07,Q050,3,"The provided image was captured during a liquid-liquid extraction process. Whether the image exhibits **Phase separation succeed** or **Phase separation unfinished**, and reason?",Phase separation succeed,"Phase separation succeed.
+
+Reason: Two distinct, immiscible layers are visible with a sharp, horizontal interface. The upper layer is clear and the lower layer is slightly colored; there’s no emulsion or turbidity at the boundary, indicating complete separation.",1,Predicted label matches reference.,success,
