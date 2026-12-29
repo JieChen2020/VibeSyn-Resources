@@ -1,0 +1,356 @@
+[
+    {
+        "system_prompt": "You are an expert in TLC.\n\nAnalyze the provided image. This is a thin-layer chromatography (TLC) image.",
+        "question": "Please analyze the TLC characteristics, including the number of spots, the shape characteristics of the spots, the Rf values corresponding to the spots and possible tailing Rf range."
+    },
+    {
+        "id": "Q001",
+        "images": [
+            "image_01.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q002",
+        "images": [
+            "image_02.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q003",
+        "images": [
+            "image_03.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q004",
+        "images": [
+            "image_04.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q005",
+        "images": [
+            "image_05.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q006",
+        "images": [
+            "image_06.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q007",
+        "images": [
+            "image_07.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q008",
+        "images": [
+            "image_08.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q009",
+        "images": [
+            "image_09.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q010",
+        "images": [
+            "image_10.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q011",
+        "images": [
+            "image_11.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q012",
+        "images": [
+            "image_12.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q013",
+        "images": [
+            "image_13.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q014",
+        "images": [
+            "image_14.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q015",
+        "images": [
+            "image_15.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q016",
+        "images": [
+            "image_16.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q017",
+        "images": [
+            "image_17.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q018",
+        "images": [
+            "image_18.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q019",
+        "images": [
+            "image_19.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q020",
+        "images": [
+            "image_20.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q021",
+        "images": [
+            "image_21.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q022",
+        "images": [
+            "image_22.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q023",
+        "images": [
+            "image_23.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q024",
+        "images": [
+            "image_24.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q025",
+        "images": [
+            "image_25.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q026",
+        "images": [
+            "image_26.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q027",
+        "images": [
+            "image_27.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q028",
+        "images": [
+            "image_28.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q029",
+        "images": [
+            "image_29.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q030",
+        "images": [
+            "image_30.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q031",
+        "images": [
+            "image_31.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q032",
+        "images": [
+            "image_32.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q033",
+        "images": [
+            "image_33.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q034",
+        "images": [
+            "image_34.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q035",
+        "images": [
+            "image_35.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q036",
+        "images": [
+            "image_36.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q037",
+        "images": [
+            "image_37.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q038",
+        "images": [
+            "image_38.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q039",
+        "images": [
+            "image_39.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q040",
+        "images": [
+            "image_40.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q041",
+        "images": [
+            "image_41.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q042",
+        "images": [
+            "image_42.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q043",
+        "images": [
+            "image_43.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q044",
+        "images": [
+            "image_44.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q045",
+        "images": [
+            "image_45.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q046",
+        "images": [
+            "image_46.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q047",
+        "images": [
+            "image_47.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q048",
+        "images": [
+            "image_48.png"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q049",
+        "images": [
+            "image_49.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q050",
+        "images": [
+            "image_50.jpg"
+        ],
+        "correct_answer": ""
+    }
+]

@@ -1,0 +1,356 @@
+[
+    {
+        "system_prompt": "You are an expert in TLC.\n\nAnalyze the provided image. This is a thin-layer chromatography (TLC) image. The positions of the solvent front and starting line must be determined relative to the full height of the green fluorescent silica gel plate.\n\nSolvent front: The expected position is approximately 25¡§C30% of the total plate height downward from the top edge of the green fluorescent silica gel plate (i.e., the very top of the image).\n\nStarting line: The expected position is approximately 15-20% of the total plate height upward from the bottom edge of the green fluorescent silica gel plate (i.e., the very bottom of the image).\n\nIdentification of reference lines:\n\nThe solvent front and starting line may or may not be visibly marked in the image.\n\nIf a visible black horizontal line is present within the corresponding expected positional region, use its actual position as the solvent front or starting line.\n\nIf no visible black horizontal line is present within the corresponding expected positional region, assume that the reference line is located at the expected position specified above.\n\nExclusion of visual artifacts and faint spots:\n\nIgnore any diagonal or oblique shadows near the top of the TLC plate, as they are imaging artifacts rather than chromatographic spots or reference lines.\n\nIgnore extremely faint, low-contrast spots on the TLC plate. Such spots should not be counted, assigned Rf values, or considered when evaluating spot morphology or tailing.\n\nUse the identified or assumed positions of the solvent front and starting line to calculate the Rf values.\n\nPlease analyze the TLC characteristics, including the number of spots, the shape characteristics of the spots, the Rf values corresponding to the spots, and the possible tailing Rf range.\n\nThe Rf value of a spot located at or immediately above the starting line is 0¡§C0.02. The Rf value of a spot near the solvent front is 0.95¡§C1.0.\n\nThe shape characteristics of spots:\n\nNormal: The spot has a relatively round shape, with no noticeable tailing or weak tailing, and it is not close to the solvent front.\n\nCrescent-shaped: A crescent-shaped spot appears as a curved, arc-like band rather than a compact round spot. It usually shows uneven migration, with one side darker or thicker and the spot spreading in a half-moon shape.\n\nTailing: The spot displays tailing, meaning the spot is elongated. It is important to distinguish the tail from the overlap of other spots.\n\nMultiple spots that are difficult to separate: Several spots almost overlap or are very close to each other; pay attention to distinguishing overlapping spots from tailing.\n\nNear the solvent front (no visible spot on the main plate): No visible spot is present in the main separation region, but a spot is visible at or near the identified or assumed solvent front.",
+        "question": "Please analyze the TLC characteristics, including the number of spots, the shape characteristics of the spots, the Rf values corresponding to the spots and possible tailing Rf range."
+    },
+    {
+        "id": "Q001",
+        "images": [
+            "image_01.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q002",
+        "images": [
+            "image_02.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q003",
+        "images": [
+            "image_03.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q004",
+        "images": [
+            "image_04.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q005",
+        "images": [
+            "image_05.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q006",
+        "images": [
+            "image_06.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q007",
+        "images": [
+            "image_07.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q008",
+        "images": [
+            "image_08.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q009",
+        "images": [
+            "image_09.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q010",
+        "images": [
+            "image_10.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q011",
+        "images": [
+            "image_11.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q012",
+        "images": [
+            "image_12.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q013",
+        "images": [
+            "image_13.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q014",
+        "images": [
+            "image_14.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q015",
+        "images": [
+            "image_15.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q016",
+        "images": [
+            "image_16.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q017",
+        "images": [
+            "image_17.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q018",
+        "images": [
+            "image_18.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q019",
+        "images": [
+            "image_19.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q020",
+        "images": [
+            "image_20.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q021",
+        "images": [
+            "image_21.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q022",
+        "images": [
+            "image_22.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q023",
+        "images": [
+            "image_23.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q024",
+        "images": [
+            "image_24.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q025",
+        "images": [
+            "image_25.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q026",
+        "images": [
+            "image_26.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q027",
+        "images": [
+            "image_27.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q028",
+        "images": [
+            "image_28.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q029",
+        "images": [
+            "image_29.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q030",
+        "images": [
+            "image_30.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q031",
+        "images": [
+            "image_31.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q032",
+        "images": [
+            "image_32.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q033",
+        "images": [
+            "image_33.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q034",
+        "images": [
+            "image_34.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q035",
+        "images": [
+            "image_35.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q036",
+        "images": [
+            "image_36.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q037",
+        "images": [
+            "image_37.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q038",
+        "images": [
+            "image_38.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q039",
+        "images": [
+            "image_39.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q040",
+        "images": [
+            "image_40.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q041",
+        "images": [
+            "image_41.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q042",
+        "images": [
+            "image_42.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q043",
+        "images": [
+            "image_43.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q044",
+        "images": [
+            "image_44.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q045",
+        "images": [
+            "image_45.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q046",
+        "images": [
+            "image_46.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q047",
+        "images": [
+            "image_47.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q048",
+        "images": [
+            "image_48.png"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q049",
+        "images": [
+            "image_49.jpg"
+        ],
+        "correct_answer": ""
+    },
+    {
+        "id": "Q050",
+        "images": [
+            "image_50.jpg"
+        ],
+        "correct_answer": ""
+    }
+]
