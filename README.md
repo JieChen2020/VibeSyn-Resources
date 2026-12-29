@@ -1,8 +1,8 @@
-<img width="2560" height="1444" alt="image" src="https://github.com/user-attachments/assets/15c71acc-e5e5-4913-94e4-d8f441f68765" /># VibeSyn Resources
+# VibeSyn Resources
 
 **Tools, equipment control software, and benchmark datasets for the VibeSyn system.**
 
-
+<img width="2560" height="1444" alt="image" src="https://github.com/user-attachments/assets/15c71acc-e5e5-4913-94e4-d8f441f68765" />
 
 ## Overview
 
