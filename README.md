@@ -1,6 +1,8 @@
 # VibeSyn Resources
 
 **Tools, equipment control software, and benchmark datasets for the VibeSyn system.**
+![Uploading image.png…]()
+
 
 ## Overview
 
